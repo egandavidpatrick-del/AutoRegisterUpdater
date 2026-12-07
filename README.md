@@ -279,6 +279,8 @@ It enforces mandatory completion of Issued For, Document Delivery and Sheet Size
 **Software Requirements**
 - Microsoft Office 365 is Installed on the users computer ensuring Microsoft Excel is installed.
 
+- Auto Document Issue Register Updater comes with its own Windows Installer (.MSI) and bootstrapper (setup.exe) which allow the software to be installed on any x-64-bit Computer. The software can also be removed cleanly from the Programs and Features in the Control Panel.
+
 ---
 [Back to top](#enterprise-project)
 <a id="live-demo"></a>
