@@ -158,7 +158,7 @@ For reliable operation of the software's file-locking and file-in-use safeguards
 
 - Microsoft Visual Studio 2022 Installer Projects
 
-- Auto Document Issue Register Updater comes with its own Windows Installer (.MSI) and bootstrapper (setup.exe) which allow the software to be installed on any x-64-bit Computer. The software can also be removed cleanly from the Programs and Features in the Control Panel. 
+- The Auto Document Issue Register Updater includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 --- 
 
 [Back to top](#enterprise-project)
