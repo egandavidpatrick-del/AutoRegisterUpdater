@@ -148,7 +148,7 @@ For reliable operation of the software's file-locking and file-in-use safeguards
 | Component                           | Technology                                                                                               | Responsibility                                                                                   |
 | ----------------------------------- | -------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | Operator client                     | C# WinForms                                                                                              | Auto Document Issue Register Client application                                                  |
-| Microsoft Interop Excel Assembly    | C# WinForms desktop application using Microsoft Office Interop for Excel automation.                     | A .NET interoperability layer that provides programmatic access to Excel.                        |
+
 
 <h4>Integrated Development Environment</h4>
 
