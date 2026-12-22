@@ -59,7 +59,7 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 ---
 ## 🏗 Software Design Philosophy
 
-> **No AI. No ML No Internet No fluff. Just engineering.**
+> **No AI. No ML. No Internet. No fluff. Just engineering.**
 
 Auto Document Issue Register Updater is built like the structures I trust — with reinforced concrete and steel. What that means for your company's workflow:
 
