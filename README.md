@@ -112,7 +112,7 @@ This repository includes:
 - Auto-generates Document Issue Register PDF File Name - Document Issue Register [Date].pdf
 - Sets Document Issue Register Output PDF Directory
 - Manages Recipients List - Client, Architect, Project Manager, Quantity Surveyor, Main Contractor, Mechanical Contractor, Electrical Contractor, Structural Engineer with Initials + Name fields
-- Issue Date picker - 02-09-26
+- Issue Date picker - 24-12-26
 - Clear controls - Clear Recipients List, Clear Issue Register Fields, Clear Drawing Fields, Clear All Revisions Fields
 - Open in Excel / Open Drawing Directory / Open Register Directory / View Register PDF
 - Optional Contract Specification Documents with Revision - Electrical Contract Specification, Electrical Pricing Document, Mechanical Contract Specification, Mechanical Pricing Document
@@ -171,7 +171,7 @@ This is a standalone on-premises WinForms C# desktop application.
 
 - Single-form UI shown above hero image
 - Grouped panels: Register File, Register Directory, Drawings Directory, PDF Output, Recipients List, Contract Specs, Supporting Docs, Issued For, Delivery, Sheet Size
-- Browse dialogs, date picker 02-09-26, checkboxes with revision textboxes, radio groups, action buttons - Clear, Open, View, Update Register
+- Browse dialogs, date picker 24-12-26, checkboxes with revision textboxes, radio groups, action buttons - Clear, Open, View, Update Register
 
 **2. File System Layer**
 
