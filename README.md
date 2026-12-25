@@ -54,7 +54,7 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 | 👥 [Who Is It For](#who-is-it-for) |🏗️ [Updater Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
 |  |  🔒 [Known Scope & Caveats](#File-Locking) |  🛠️ [Setup & Removal](#setup) |
-
+|  | |  🛠️ [Setup & Removal](#setup) |
 
 ---
 ## 🏗 Software Design Philosophy
