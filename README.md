@@ -150,6 +150,8 @@ This repository includes:
 
 - Microsoft Visual Studio 2022 Installer Projects
 
+- Auto Document Issue Register Updater includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
+
 --- 
 [Back to top](#enterprise-project)
 <a id="setup"></a>
