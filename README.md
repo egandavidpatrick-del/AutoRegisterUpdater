@@ -52,8 +52,8 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 | 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
 | 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) |🏗️ [Updater Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
-| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [Infrastructure](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
-|  |  🔒 [File Locking](#File-Locking) |  | |
+| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
+|  |  🔒 [Known Scope & Caveats](#File-Locking) |  | |
  | | |
 
 ---
@@ -125,20 +125,12 @@ This repository includes:
 ---
 [Back to top](#enterprise-project)
 <a id="File-Locking"></a>
-## 🔒 Document Issue Register File Locking Important!
+## 🔒 Known Scope & Caveats
 
-The Auto Document Issue Register Updater software is designed as an on-premise application and is intended to be installed on a Windows 11 Pro 64-bit computer.
-
-It is important to consider where the Document Issue Register spreadsheet is stored. The spreadsheet may be located either on the local hard drive of the host computer or on a shared network file server accessible to authorised users.
-
-The software incorporates a file-locking mechanism designed to prevent multiple users from simultaneously accessing and modifying the Document Issue Register. This safeguard is effective when the spreadsheet is stored locally or on a conventional network file server.
-
-However, it is important to note that the built-in file-locking mechanism is not effective when the Document Issue Register is accessed through a cloud-based storage solution. Cloud storage and synchronisation services may not support or recognise the application's file-locking mechanism in the same way as a local or network-based file system.
-
-Therefore, if the Document Issue Register is stored on a cloud drive, the file-locking functionality within the Auto Document Issue Register Updater software cannot be relied upon. In this scenario, there are no guaranteed safeguards to prevent multiple users or processes from accessing and modifying the spreadsheet simultaneously.
-
-For reliable operation of the software's file-locking and file-in-use safeguards, it is recommended that the Document Issue Register be stored either on the local hard drive of the host computer or on a conventional communal network file server.
-
+* **Initial Population Only:** The tool automates the first bulk import of drawings into a blank sheet; later additions and revisions must be entered by hand.
+* **Strict Naming Rules:** Drawing PDFs must match the uppercase `[Number] [Title]-[Size]-[Revision].pdf` pattern, or validation will block the run.
+* **On-Premise Storage:** Keep the master workbook on a local drive or standard network share, as cloud sync folders bypass built-in file locks.
+* **UI Lock During Runs:** Large batches freeze window movement while processing completes.
 ---
 
 [Back to top](#enterprise-project)
@@ -160,6 +152,12 @@ For reliable operation of the software's file-locking and file-in-use safeguards
 
 - The Auto Document Issue Register Updater includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 --- 
+
+## Setup & Removal
+
+* **Install:** Run `setup.exe` with administrator rights, keep the default Program Files folder, and enable access for all users.
+* **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
+
 
 [Back to top](#enterprise-project)
 <a id="enola-architecture"></a>
@@ -271,14 +269,13 @@ It enforces mandatory completion of Issued For, Document Delivery and Sheet Size
 ---
 [Back to top](#enterprise-project)
 <a id="operational-infrastructure"></a>
-## ⚙️ Operational Infrastructure
+## ⚙️ System Prerequisites & Hardware
 
-**Development and Test Environment**
+To run the utility smoothly, the host workstation needs:
+* **OS & Office:** 64-bit Windows 11 Pro with an activated desktop copy of Microsoft Excel (browser or mobile viewers are unsupported).
+* **Hardware:** At least 8 GB of memory, 50 MB of disk space, and a 1440×900 display.
+* **Excel State:** Close the target workbook in Excel, Teams, and cloud previews before starting an update.
 
-- Developed and tested on Windows 11 Pro x64-bit Computer.
-
-**Software Requirements**
-- Microsoft Office 365 is Installed on the users computer ensuring Microsoft Excel is installed.
 
 ---
 [Back to top](#enterprise-project)
