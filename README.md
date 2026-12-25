@@ -206,17 +206,17 @@ This is a standalone on-premises WinForms C# desktop application.
 <h3>Auto Document Issue Register Updater - File Menu & Help Menu Options</h3>
 
 <p align="left">
-  <img src="./images/image2.png" width="49%" alt="alt="Auto Document Issue Register  - File Menu Options">
+  <img src="./images/image2.png" width="49%" alt="alt="Auto Document Issue Register - File Menu Options">
   <img src="./images/image3.png" width="49%" alt="Auto Document Issue Register - Help Menu Options">
 </p>
 <h3>Auto Document Issue Register Updater - About Dialog & Interactive Tooltip help</h3>
 <p align="left">
-  <img src="./images/image4.png" width="49%" alt="alt="Auto Document Issue Register  - File Menu Options">
+  <img src="./images/image4.png" width="49%" alt="alt="Auto Document Issue Register - File Menu Options">
   <img src="./images/image5.png" width="49%" alt="Auto Document Issue Register - Help Menu Options">
 </p>
 <h3>Auto Document Issue Register Updater - Only one Instance of Auto Document Issue Register Updater allowed to operate</h3>
 <p align="left">
-<img src="/images/image6.png" width="99%" alt="Auto Document Issue Updater Main User Interface">
+<img src="/images/image6.png" width="99%" alt="Auto Document Issue Updater Single-Instance Notification">
 </p>
 
 💡 **Tip:** Click the image for the full-size version.
