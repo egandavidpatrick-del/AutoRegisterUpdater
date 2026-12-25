@@ -50,7 +50,7 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 | 📖 Overview | 🛠️ Technical | 📚 Resources | 📈 About |
 |:-----------:|:------------:|:------------:|:----------:|
 | 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
-| 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
+| 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 🛠️ [Setup & Removal](#setup) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
 | 👥 [Who Is It For](#who-is-it-for) |🏗️ [Updater Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
 |  |  🔒 [Known Scope & Caveats](#File-Locking) |  | |
@@ -152,8 +152,9 @@ This repository includes:
 
 - The Auto Document Issue Register Updater includes its own Windows installer (.MSI) and bootstrapper (setup.exe), allowing the software to be installed on any x64 computer. It can also be cleanly uninstalled via Programs and Features in the Control Panel.
 --- 
-
-## Setup & Removal
+[Back to top](#enterprise-project)
+<a id="setup"></a>
+## 🛠 Setup & Removal
 
 * **Install:** Run `setup.exe` with administrator rights, keep the default Program Files folder, and enable access for all users.
 * **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
