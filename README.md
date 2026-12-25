@@ -53,7 +53,7 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 | 🌐 [Platform Overview](#-platform-overview) | 🔴 [Live Demo](#-live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#-results) |
 | 💡 [Solution](#-solution) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 🏗️ [Updater Architecture](#-auto-document-issue-register-updater-case-study--custom-utility-application-architecture) | 🚦 [Project Status](#-project-status) |
 | 👥 [Who Is It For](#-who-is-it-for) | 📦 [Contents](#-repository-contents) | 🛠️ [Tech Stack](#-tech-stack) | 👤 [Author](#-author) |
-| 🚀 [Why It's Better](#-why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#-documentation) | ⚙️ [System Prerequisites & Hardware](#-system-prerequisites--hardware) | |
+| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#-documentation) | ⚙️ [System Prerequisites & Hardware](#-system-prerequisites--hardware) | |
 | | | 🛠️ [Setup & Removal](#-setup--removal) | |
 | | | 🔒 [Known Scope & Caveats](#-known-scope--caveats) | |
 
