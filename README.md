@@ -211,7 +211,7 @@ This is a standalone on-premises WinForms C# desktop application.
 </p>
 <h3>Auto Document Issue Register Updater - About Dialog & Interactive Tooltip help</h3>
 <p align="left">
-  <img src="./images/image4.png" width="49%" alt="alt="File Menu Options">
+  <img src="./images/image4.png" width="49%" alt="alt="About Dialog">
   <img src="./images/image5.png" width="49%" alt="Interactive Tooltip Help">
 </p>
 <h3>Auto Document Issue Register Updater - Only one Instance of Auto Document Issue Register Updater allowed to operate</h3>
