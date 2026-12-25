@@ -159,7 +159,7 @@ This repository includes:
 <a id="setup"></a>
 ## 🛠 Setup & Removal
 
-* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\AutoRegisterUpdater\` Program Files folder, and enable access for all users.
+* **Install:** Run `setup.exe` with administrator rights, keep the default `C:\Program Files\AutoRegisterUpdater\` folder, and enable access for all users.
 * **Remove:** Uninstall the tool through Windows Control Panel under Programs and Features.
 
 
