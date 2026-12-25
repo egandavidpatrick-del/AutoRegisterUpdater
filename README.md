@@ -47,14 +47,16 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 
 ## 📑 Table of Contents
 
-| 📖 Overview | 🛠️ Technical | 📚 Resources | 📈 About |
+
+| 📖 Overview | 📚 Resources | 🛠️ Technical | 📈 About |
 |:-----------:|:------------:|:------------:|:----------:|
-| 🌐 [Platform Overview](#platform-overview) | ✨ [Key Features](#key-features) | 📦 [Contents](#repository-contents) | 📊 [Results](#results) |
-| 💡 [Solution](#solution) | 🛠️ [Tech Stack](#tech-stack) | 📚 [Documentation](#documentation) | 🚦 [Project Status](#project-status) |
-| 👥 [Who Is It For](#who-is-it-for) |🏗️ [Updater Architecture](#enola-architecture) | 🖼️ [Screenshots](#screenshots-project-navigator--enola) | 👤 [Author](#author) |
-| 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows)  | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | 🔴 [Live Demo](#live-demo) | |
-|  |  🔒 [Known Scope & Caveats](#File-Locking) | 
-|  |  🛠️ [Setup & Removal](#setup) |
+| 🌐 [Platform Overview](#-platform-overview) | 🔴 [Live Demo](#-live-demo) | ✨ [Key Features](#key-features) | 📊 [Results](#-results) |
+| 💡 [Solution](#-solution) | 🖼️ [Screenshots](#-screenshots-auto-document-issue-register-updater-case-study--custom-utility-application) | 🏗️ [Updater Architecture](#-auto-document-issue-register-updater-case-study--custom-utility-application-architecture) | 🚦 [Project Status](#-project-status) |
+| 👥 [Who Is It For](#-who-is-it-for) | 📦 [Contents](#-repository-contents) | 🛠️ [Tech Stack](#-tech-stack) | 👤 [Author](#-author) |
+| 🚀 [Why It's Better](#-why-its-better-than-traditional-workflows) | 📚 [Documentation](#-documentation) | ⚙️ [System Prerequisites & Hardware](#-system-prerequisites--hardware) | |
+| | | 🛠️ [Setup & Removal](#-setup--removal) | |
+| | | 🔒 [Known Scope & Caveats](#-known-scope--caveats) | |
+
 
 ---
 ## 🏗 Software Design Philosophy
