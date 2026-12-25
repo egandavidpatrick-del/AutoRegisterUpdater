@@ -55,7 +55,7 @@ Completing a Document Issue register typically is a time consuming, tedious and 
 | 👥 [Who Is It For](#who-is-it-for) | 📦 [Contents](#repository-contents) | 🛠️ [Tech Stack](#tech-stack) | 👤 [Author](#author) |
 | 🚀 [Why It's Better](#why-is-it-better-than-traditional-workflows) | 📚 [Documentation](#documentation) | ⚙️ [System Prerequisites & Hardware](#operational-infrastructure) | |
 | | | 🛠️ [Setup & Removal](#setup) | |
-| | | 🔒 [Known Scope & Caveats](#known-scope--caveats) | |
+| | | 🔒 [Known Scope & Caveats](#File-Locking) | |
 
 
 ---
